@@ -176,11 +176,12 @@ function Home() {
           <div className="container">
             <div className="row" >
                 <p>
-                  Please note that Google has made the decision to remove third-party apps and clocks from the Fitbit app gallery for users in the European Economic Area in June 2024. Users in other countries will not be impacted. (<a href="https://support.google.com/fitbit/answer/14237121?hl=en">Source</a>) <br/>
-                  In addition the most current Fitbit devices, e.g., Sense 2, Versa 4 do not support third-party apps and clocks.<br/><br/>
-                  Cozie Fitbit is such a third-party app.
-                  Hence, we have decided to stop the support of Cozie Fitbit. <br/>
-                  As an alternative, we recommend using <a href="https://cozie-apple.app/">Cozie Apple</a>.
+                  <h1>End of Cozie on Fitbit</h1>
+                  Following Google's decision to remove third-party apps from Fitbit Sense and Versa smartwatches for users in the European Economic Area in June 2024 (<a href="https://support.google.com/fitbit/answer/14237121?hl=en">Source</a>), Google announced in November 2026 that these devices will soon lose the ability to install or update third-party apps and clock faces globally. (<a href="https://support.google.com/googlehealth/thread/477099339/important-update-to-the-fitbit-app-gallery">Source</a>)  <br/>
+                  Unfortunately, this marks the definitve end of Cozie on Fitbit. All Cozie Fitbit user data will be permantently deleted on February 9, 2027.<br/>
+                  We would like to thank everyone who has used Cozie on Fitbit and contributed to its development over the years. Your support and contributions have been greatly appreciated! <br/>
+                  Cozie is still actively developed for Apple Watch, and we look forward to welcoming you there. <br/>
+                  Find out more: <a href="https://cozie-apple.app">cozie-apple.app</a>
                 </p>
             </div>
           </div>
